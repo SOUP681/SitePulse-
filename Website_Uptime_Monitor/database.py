@@ -4,7 +4,7 @@ import mysql.connector
 connection = mysql.connector.connect(
     host="localhost",
     user="root",
-    password="YourNewStrongPassword123!",
+    password="!",
     database="website_monitor"
 )
 
