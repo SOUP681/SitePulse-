@@ -1,4 +1,4 @@
-# SitePulse – Website Uptime and Performance Monitor
+# SitePulse 
 
 ## Project Overview
 
