@@ -1,13 +1,12 @@
 
 import streamlit as st
 import pandas as pd
-import mysql.connector
 import plotly.express as px
-from streamlit_autorefresh import st_autorefresh
+from pathlib import Path
 
 # Page configuration
 st.set_page_config(
-    page_title="Website Monitor Dashboard",
+    page_title="SitePulse Dashboard",
     page_icon="🌐",
     layout="wide"
 )
@@ -15,55 +14,43 @@ st.set_page_config(
 # Dashboard heading
 st.title("🌐 Website Uptime and Performance Monitor")
 st.write("Monitor website availability and response time.")
-st_autorefresh(
-    interval=5000,
-    key="dashboard_refresh"
-)
 
 # Refresh button
 if st.button("🔄 Refresh Data"):
     st.rerun()
 
-# MySQL connection
+# Read CSV data
+csv_file = Path(__file__).with_name("website_data.csv")
+
 try:
-    connection = mysql.connector.connect(
-        host="localhost",
-        user="root",
-        password="YourNewStrongPassword123!",
-        database="website_monitor"
-    )
+    df = pd.read_csv(csv_file)
 
-    query = """
-        SELECT * FROM website_checks
-        ORDER BY timestamp DESC
-    """
-
-    df = pd.read_sql(query, connection)
-    connection.close()
-
-except mysql.connector.Error as error:
-    st.error(f"MySQL connection error: {error}")
+except Exception as error:
+    st.error(f"Unable to read CSV file: {error}")
     st.stop()
 
 if not df.empty:
 
-    df["timestamp"] = pd.to_datetime(df["timestamp"])
+    df["checked_at"] = pd.to_datetime(df["checked_at"])
+    df["response_time"] = pd.to_numeric(
+        df["response_time"], errors="coerce"
+    )
 
     # Website Health Alerts
     st.subheader("🚨 Website Health Alerts")
 
     latest_data = (
-        df.sort_values("timestamp")
+        df.sort_values("checked_at")
         .groupby("website")
         .tail(1)
     )
 
     for _, row in latest_data.iterrows():
 
-        if row["website_status"] == "DOWN":
+        if row["status"] == "DOWN":
             st.error(f"🔴 {row['website']} is DOWN!")
 
-        elif row["website_status"] == "HTTP ERROR":
+        elif row["status"] == "HTTP ERROR":
             st.warning(f"🟠 {row['website']} has an HTTP Error!")
 
         elif pd.notna(row["response_time"]) and row["response_time"] > 2000:
@@ -77,8 +64,7 @@ if not df.empty:
 
     selected_website = st.selectbox(
         "Select Website",
-        ["All Websites"] + sorted(df["website"].unique().tolist()),
-        key="website_filter"
+        ["All Websites"] + sorted(df["website"].unique().tolist())
     )
 
     if selected_website != "All Websites":
@@ -87,9 +73,9 @@ if not df.empty:
     # Summary calculations
     total_checks = len(df)
 
-    up_count = (df["website_status"] == "UP").sum()
-    down_count = (df["website_status"] == "DOWN").sum()
-    error_count = (df["website_status"] == "HTTP ERROR").sum()
+    up_count = (df["status"] == "UP").sum()
+    down_count = (df["status"] == "DOWN").sum()
+    error_count = (df["status"] == "HTTP ERROR").sum()
 
     uptime = round((up_count / total_checks) * 100, 2)
 
@@ -122,12 +108,7 @@ if not df.empty:
     # Pie chart
     st.subheader("🌐 Website Availability")
 
-    status_counts = (
-        df["website_status"]
-        .value_counts()
-        .reset_index()
-    )
-
+    status_counts = df["status"].value_counts().reset_index()
     status_counts.columns = ["Status", "Count"]
 
     fig1 = px.pie(
@@ -151,7 +132,7 @@ if not df.empty:
             response_data,
             x="website",
             y="response_time",
-            color="website_status",
+            color="status",
             title="Response Time by Website",
             labels={
                 "website": "Website",
@@ -168,9 +149,7 @@ if not df.empty:
     st.subheader("📈 Website-wise Uptime")
 
     uptime_data = (
-        df.assign(
-            is_up=(df["website_status"] == "UP").astype(int)
-        )
+        df.assign(is_up=(df["status"] == "UP").astype(int))
         .groupby("website")
         .agg(
             total_checks=("is_up", "count"),
@@ -188,7 +167,7 @@ if not df.empty:
 
     # Latest monitoring record
     st.caption(
-        f"Latest monitoring record: {df['timestamp'].max()}"
+        f"Latest monitoring record: {df['checked_at'].max()}"
     )
 
 else:
