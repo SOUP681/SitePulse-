@@ -1,0 +1,671 @@
+website,status_code,response_time,status,checked_at
+https://www.google.com,200,1461.89,UP,2026-12-10 11:58:08.271796
+https://www.amazon.com,503,1062.48,HTTP ERROR,2026-12-10 11:58:09.334641
+https://www.wikipedia.org,403,806.59,HTTP ERROR,2026-12-10 11:58:10.142209
+https://www.microsoft.com,200,1081.76,UP,2026-12-10 11:58:11.224351
+https://www.github.com,200,1772.74,UP,2026-12-10 11:58:13.009464
+https://www.youtube.com,200,1592.36,UP,2026-12-10 11:58:14.602489
+https://www.apple.com,200,1224.25,UP,2026-12-10 11:58:15.827120
+https://www.python.org,200,1219.3,UP,2026-12-10 11:58:17.086723
+https://www.reddit.com,200,916.64,UP,2026-12-10 11:58:18.004063
+https://www.linkedin.com,200,1175.55,UP,2026-12-10 11:58:19.179946
+https://www.google.com,200,1191.01,UP,2026-12-10 19:19:13.406706
+https://www.amazon.com,200,1088.96,UP,2026-12-10 19:19:14.505068
+https://www.wikipedia.org,403,1155.19,HTTP ERROR,2026-12-10 19:19:15.661467
+https://www.microsoft.com,200,814.44,UP,2026-12-10 19:19:16.476885
+https://www.github.com,200,1855.7,UP,2026-12-10 19:19:18.335152
+https://www.youtube.com,200,1508.68,UP,2026-12-10 19:19:19.845416
+https://www.apple.com,200,896.04,UP,2026-12-10 19:19:20.743222
+https://www.python.org,200,775.08,UP,2026-12-10 19:19:21.519295
+https://www.reddit.com,200,711.66,UP,2026-12-10 19:19:22.231975
+https://www.linkedin.com,200,1437.32,UP,2026-12-10 19:19:23.670748
+https://www.google.com,200,1119.83,UP,2026-12-10 19:38:41.759092
+https://www.amazon.com,503,904.38,HTTP ERROR,2026-12-10 19:38:42.672825
+https://www.wikipedia.org,403,1202.26,HTTP ERROR,2026-12-10 19:38:43.876619
+https://www.microsoft.com,200,1540.25,UP,2026-12-10 19:38:45.418186
+https://www.github.com,200,2466.54,UP,2026-12-10 19:38:47.886150
+https://www.youtube.com,200,1015.2,UP,2026-12-10 19:38:48.902480
+https://www.apple.com,200,666.62,UP,2026-12-10 19:38:49.570704
+https://www.python.org,200,686.38,UP,2026-12-10 19:38:50.258288
+https://www.reddit.com,200,619.58,UP,2026-12-10 19:38:50.879237
+https://www.linkedin.com,200,1006.52,UP,2026-12-10 19:38:51.888672
+https://www.google.com,200,2444.35,UP,2026-12-10 19:50:24.501400
+https://www.amazon.com,503,1816.34,HTTP ERROR,2026-12-10 19:50:26.427371
+https://www.wikipedia.org,403,1683.37,HTTP ERROR,2026-12-10 19:50:28.183351
+https://www.microsoft.com,200,1785.67,UP,2026-12-10 19:50:30.003434
+https://www.github.com,200,2664.43,UP,2026-12-10 19:50:32.686847
+https://www.youtube.com,200,1508.22,UP,2026-12-10 19:50:34.197417
+https://www.apple.com,200,1209.47,UP,2026-12-10 19:50:35.410769
+https://www.python.org,200,1067.25,UP,2026-12-10 19:50:36.554515
+https://www.reddit.com,200,1069.54,UP,2026-12-10 19:50:37.625568
+https://www.linkedin.com,200,1618.8,UP,2026-12-10 19:50:39.247226
+https://www.google.com,200,904.76,UP,2026-12-10 19:53:04.651077
+https://www.amazon.com,503,888.62,HTTP ERROR,2026-12-10 19:53:05.549601
+https://www.wikipedia.org,403,802.33,HTTP ERROR,2026-12-10 19:53:06.355227
+https://www.microsoft.com,200,750.26,UP,2026-12-10 19:53:07.106522
+https://www.github.com,200,1581.66,UP,2026-12-10 19:53:08.689384
+https://www.youtube.com,200,985.9,UP,2026-12-10 19:53:09.676774
+https://www.apple.com,200,705.39,UP,2026-12-10 19:53:10.383324
+https://www.python.org,200,669.43,UP,2026-12-10 19:53:11.054135
+https://www.reddit.com,200,619.19,UP,2026-12-10 19:53:11.675052
+https://www.linkedin.com,200,1399.64,UP,2026-12-10 19:53:13.076071
+https://www.google.com,200,1324.77,UP,2026-12-10 19:55:11.563755
+https://www.amazon.com,503,961.38,HTTP ERROR,2026-12-10 19:55:12.530190
+https://www.wikipedia.org,403,761.89,HTTP ERROR,2026-12-10 19:55:13.293405
+https://www.microsoft.com,200,785.01,UP,2026-12-10 19:55:14.079792
+https://www.github.com,200,1389.13,UP,2026-12-10 19:55:15.471205
+https://www.youtube.com,200,1023.29,UP,2026-12-10 19:55:16.495576
+https://www.apple.com,200,710.62,UP,2026-12-10 19:55:17.207508
+https://www.python.org,200,742.53,UP,2026-12-10 19:55:17.952608
+https://www.reddit.com,200,866.47,UP,2026-12-10 19:55:18.822069
+https://www.linkedin.com,200,1431.31,UP,2026-12-10 19:55:20.261525
+https://www.google.com,200,1117.06,UP,2026-12-10 19:55:42.403658
+https://www.amazon.com,503,1020.51,HTTP ERROR,2026-12-10 19:55:43.434031
+https://www.wikipedia.org,403,834.85,HTTP ERROR,2026-12-10 19:55:44.272522
+https://www.microsoft.com,200,853.2,UP,2026-12-10 19:55:45.129044
+https://www.github.com,200,1531.68,UP,2026-12-10 19:55:46.661815
+https://www.youtube.com,200,978.49,UP,2026-12-10 19:55:47.642273
+https://www.apple.com,200,726.73,UP,2026-12-10 19:55:48.369962
+https://www.python.org,200,1062.32,UP,2026-12-10 19:55:49.433431
+https://www.reddit.com,200,584.3,UP,2026-12-10 19:55:50.018849
+https://www.linkedin.com,200,1830.62,UP,2026-12-10 19:55:51.850938
+https://www.google.com,200,1216.6,UP,2026-12-10 19:58:15.569819
+https://www.amazon.com,503,1250.61,HTTP ERROR,2026-12-10 19:58:16.975658
+https://www.wikipedia.org,403,1346.82,HTTP ERROR,2026-12-10 19:58:18.324325
+https://www.microsoft.com,200,1005.32,UP,2026-12-10 19:58:19.330901
+https://www.github.com,200,1744.93,UP,2026-12-10 19:58:21.077034
+https://www.youtube.com,200,1010.53,UP,2026-12-10 19:58:22.088856
+https://www.apple.com,200,1164.89,UP,2026-12-10 19:58:23.255308
+https://www.python.org,200,1284.81,UP,2026-12-10 19:58:24.546867
+https://www.reddit.com,200,1287.75,UP,2026-12-10 19:58:25.836401
+https://www.linkedin.com,200,1575.01,UP,2026-12-10 19:58:27.413955
+https://www.google.com,200,952.37,UP,2026-12-10 20:00:22.516467
+https://www.amazon.com,503,1037.27,HTTP ERROR,2026-12-10 20:00:23.590899
+https://www.wikipedia.org,403,958.78,HTTP ERROR,2026-12-10 20:00:24.551758
+https://www.microsoft.com,200,985.18,UP,2026-12-10 20:00:25.538576
+https://www.github.com,200,1588.13,UP,2026-12-10 20:00:27.134037
+https://www.youtube.com,200,1717.22,UP,2026-12-10 20:00:28.852328
+https://www.apple.com,200,746.66,UP,2026-12-10 20:00:29.600218
+https://www.python.org,200,645.35,UP,2026-12-10 20:00:30.247327
+https://www.reddit.com,200,982.7,UP,2026-12-10 20:00:31.233452
+https://www.linkedin.com,200,1369.91,UP,2026-12-10 20:00:32.604859
+https://www.google.com,200,1023.7,UP,2026-12-10 20:00:53.899335
+https://www.amazon.com,200,1259.99,UP,2026-12-10 20:00:55.163449
+https://www.wikipedia.org,403,755.21,HTTP ERROR,2026-12-10 20:00:55.919774
+https://www.microsoft.com,200,881.73,UP,2026-12-10 20:00:56.803341
+https://www.github.com,200,2573.67,UP,2026-12-10 20:00:59.385207
+https://www.youtube.com,200,1099.91,UP,2026-12-10 20:01:00.487388
+https://www.apple.com,200,772.23,UP,2026-12-10 20:01:01.260743
+https://www.python.org,200,1109.83,UP,2026-12-10 20:01:02.372884
+https://www.reddit.com,200,770.68,UP,2026-12-10 20:01:03.145014
+https://www.linkedin.com,200,1601.6,UP,2026-12-10 20:01:04.748673
+https://www.google.com,200,1294.1,UP,2026-12-10 20:03:29.701072
+https://www.amazon.com,503,1269.2,HTTP ERROR,2026-12-10 20:03:30.975513
+https://www.wikipedia.org,403,779.04,HTTP ERROR,2026-12-10 20:03:31.756204
+https://www.microsoft.com,200,791.86,UP,2026-12-10 20:03:32.549191
+https://www.github.com,200,2280.81,UP,2026-12-10 20:03:34.831167
+https://www.youtube.com,200,3251.69,UP,2026-12-10 20:03:38.089158
+https://www.apple.com,200,926.34,UP,2026-12-10 20:03:39.016849
+https://www.python.org,200,1156.52,UP,2026-12-10 20:03:40.175225
+https://www.reddit.com,200,892.56,UP,2026-12-10 20:03:41.069783
+https://www.linkedin.com,200,1187.79,UP,2026-12-10 20:03:42.259056
+https://www.google.com,200,1166.04,UP,2026-12-10 20:05:36.233750
+https://www.amazon.com,503,1219.69,HTTP ERROR,2026-12-10 20:05:37.457328
+https://www.wikipedia.org,403,1068.63,HTTP ERROR,2026-12-10 20:05:38.527522
+https://www.microsoft.com,200,1053.29,UP,2026-12-10 20:05:39.582253
+https://www.github.com,200,2203.75,UP,2026-12-10 20:05:41.787018
+https://www.youtube.com,200,857.36,UP,2026-12-10 20:05:42.645548
+https://www.apple.com,200,976.77,UP,2026-12-10 20:05:43.623965
+https://www.python.org,200,898.73,UP,2026-12-10 20:05:44.525312
+https://www.reddit.com,200,873.45,UP,2026-12-10 20:05:45.399878
+https://www.linkedin.com,200,1446.22,UP,2026-12-10 20:05:46.849544
+https://www.google.com,200,806.84,UP,2026-12-10 20:06:06.524512
+https://www.amazon.com,503,892.63,HTTP ERROR,2026-12-10 20:06:07.420050
+https://www.wikipedia.org,403,878.24,HTTP ERROR,2026-12-10 20:06:08.306499
+https://www.microsoft.com,200,988.21,UP,2026-12-10 20:06:09.296549
+https://www.github.com,200,1506.2,UP,2026-12-10 20:06:10.804126
+https://www.youtube.com,200,2368.69,UP,2026-12-10 20:06:13.173970
+https://www.apple.com,200,1140.82,UP,2026-12-10 20:06:14.316152
+https://www.python.org,200,718.91,UP,2026-12-10 20:06:15.046793
+https://www.reddit.com,200,735.53,UP,2026-12-10 20:06:15.783587
+https://www.linkedin.com,200,1546.71,UP,2026-12-10 20:06:17.331673
+https://www.google.com,200,792.8,UP,2026-12-10 20:08:44.343567
+https://www.amazon.com,503,1717.97,HTTP ERROR,2026-12-10 20:08:46.065598
+https://www.wikipedia.org,403,847.07,HTTP ERROR,2026-12-10 20:08:46.914803
+https://www.microsoft.com,200,759.02,UP,2026-12-10 20:08:47.674774
+https://www.github.com,200,1472.49,UP,2026-12-10 20:08:49.149120
+https://www.youtube.com,200,1721.78,UP,2026-12-10 20:08:50.871922
+https://www.apple.com,200,1721.37,UP,2026-12-10 20:08:52.598525
+https://www.python.org,200,1296.95,UP,2026-12-10 20:08:53.897038
+https://www.reddit.com,200,685.24,UP,2026-12-10 20:08:54.583544
+https://www.linkedin.com,200,1403.83,UP,2026-12-10 20:08:55.988902
+https://www.google.com,200,1289.34,UP,2026-12-10 20:10:34.360726
+https://www.amazon.com,503,1424.84,HTTP ERROR,2026-12-10 20:10:35.794801
+https://www.wikipedia.org,403,1602.7,HTTP ERROR,2026-12-10 20:10:37.431503
+https://www.microsoft.com,200,1854.63,UP,2026-12-10 20:10:39.290919
+https://www.github.com,200,3154.75,UP,2026-12-10 20:10:42.447472
+https://www.youtube.com,200,936.54,UP,2026-12-10 20:10:43.385316
+https://www.apple.com,200,1090.05,UP,2026-12-10 20:10:44.476632
+https://www.python.org,200,940.44,UP,2026-12-10 20:10:45.422162
+https://www.reddit.com,200,713.3,UP,2026-12-10 20:10:46.136492
+https://www.linkedin.com,200,1106.17,UP,2026-12-10 20:10:47.248031
+https://www.google.com,200,1284.74,UP,2026-12-10 20:15:50.792131
+https://www.amazon.com,503,3457.86,HTTP ERROR,2026-12-10 20:15:54.287691
+https://www.wikipedia.org,403,1386.56,HTTP ERROR,2026-12-10 20:15:55.714068
+https://www.microsoft.com,200,1288.32,UP,2026-12-10 20:15:57.012127
+https://www.github.com,200,2379.42,UP,2026-12-10 20:15:59.418672
+https://www.youtube.com,200,2526.47,UP,2026-12-10 20:16:02.192333
+https://www.apple.com,200,1238.1,UP,2026-12-10 20:16:03.436853
+https://www.python.org,200,933.33,UP,2026-12-10 20:16:04.371824
+https://www.reddit.com,200,848.89,UP,2026-12-10 20:16:05.221807
+https://www.linkedin.com,200,1818.29,UP,2026-12-10 20:16:07.041437
+https://www.google.com,200,1088.67,UP,2026-12-10 20:21:09.924958
+https://www.amazon.com,503,1015.83,HTTP ERROR,2026-12-10 20:21:10.946444
+https://www.wikipedia.org,403,1476.7,HTTP ERROR,2026-12-10 20:21:12.426338
+https://www.microsoft.com,200,969.39,UP,2026-12-10 20:21:13.400930
+https://www.github.com,200,2936.24,UP,2026-12-10 20:21:16.340380
+https://www.youtube.com,200,1471.34,UP,2026-12-10 20:21:18.011541
+https://www.apple.com,200,779.26,UP,2026-12-10 20:21:18.792031
+https://www.python.org,200,1176.0,UP,2026-12-10 20:21:19.970385
+https://www.reddit.com,200,1225.3,UP,2026-12-10 20:21:21.235485
+https://www.linkedin.com,200,1857.7,UP,2026-12-10 20:21:23.099920
+https://www.google.com,200,790.36,UP,2026-12-10 20:26:25.275792
+https://www.amazon.com,503,920.55,HTTP ERROR,2026-12-10 20:26:26.199497
+https://www.wikipedia.org,403,694.7,HTTP ERROR,2026-12-10 20:26:26.895864
+https://www.microsoft.com,200,883.14,UP,2026-12-10 20:26:27.780053
+https://www.github.com,200,1926.07,UP,2026-12-10 20:26:29.707653
+https://www.youtube.com,200,1124.01,UP,2026-12-10 20:26:30.832928
+https://www.apple.com,200,830.61,UP,2026-12-10 20:26:31.664799
+https://www.python.org,200,793.18,UP,2026-12-10 20:26:32.459273
+https://www.reddit.com,200,707.95,UP,2026-12-10 20:26:33.168370
+https://www.linkedin.com,200,1115.4,UP,2026-12-10 20:26:34.285875
+https://www.google.com,200,790.9,UP,2026-12-10 20:31:36.265101
+https://www.amazon.com,503,853.82,HTTP ERROR,2026-12-10 20:31:37.122214
+https://www.wikipedia.org,403,770.06,HTTP ERROR,2026-12-10 20:31:37.893936
+https://www.microsoft.com,200,914.46,UP,2026-12-10 20:31:38.809687
+https://www.github.com,200,1560.46,UP,2026-12-10 20:31:40.371748
+https://www.youtube.com,200,1386.38,UP,2026-12-10 20:31:41.760318
+https://www.apple.com,200,979.52,UP,2026-12-10 20:31:42.741312
+https://www.python.org,200,837.66,UP,2026-12-10 20:31:43.580402
+https://www.reddit.com,200,1024.41,UP,2026-12-10 20:31:44.605881
+https://www.linkedin.com,200,1042.73,UP,2026-12-10 20:31:45.649811
+https://www.google.com,200,1326.87,UP,2026-12-10 20:36:49.579400
+https://www.amazon.com,503,1184.82,HTTP ERROR,2026-12-10 20:36:50.769509
+https://www.wikipedia.org,403,934.65,HTTP ERROR,2026-12-10 20:36:51.705979
+https://www.microsoft.com,200,1084.87,UP,2026-12-10 20:36:52.792041
+https://www.github.com,200,2868.63,UP,2026-12-10 20:36:55.664949
+https://www.youtube.com,200,1125.47,UP,2026-12-10 20:36:56.791888
+https://www.apple.com,200,1144.27,UP,2026-12-10 20:36:57.937691
+https://www.python.org,200,1128.74,UP,2026-12-10 20:36:59.067511
+https://www.reddit.com,200,1515.89,UP,2026-12-10 20:37:00.584877
+https://www.linkedin.com,200,2159.62,UP,2026-12-10 20:37:02.748144
+https://www.google.com,200,1851.97,UP,2026-12-10 20:42:08.142744
+https://www.amazon.com,503,3326.23,HTTP ERROR,2026-12-10 20:42:11.476828
+https://www.wikipedia.org,403,1863.46,HTTP ERROR,2026-12-10 20:42:13.352769
+https://www.microsoft.com,200,2463.53,UP,2026-12-10 20:42:15.823892
+https://www.github.com,200,3717.29,UP,2026-12-10 20:42:19.544390
+https://www.youtube.com,200,2020.85,UP,2026-12-10 20:42:21.572493
+https://www.apple.com,200,1296.13,UP,2026-12-10 20:42:22.876028
+https://www.python.org,200,1257.03,UP,2026-12-10 20:42:24.155356
+https://www.reddit.com,200,1209.45,UP,2026-12-10 20:42:25.367268
+https://www.linkedin.com,200,2934.17,UP,2026-12-10 20:42:28.303902
+https://www.google.com,200,1390.74,UP,2026-12-10 20:47:31.551542
+https://www.amazon.com,503,1151.4,HTTP ERROR,2026-12-10 20:47:32.712424
+https://www.wikipedia.org,403,1016.83,HTTP ERROR,2026-12-10 20:47:33.731692
+https://www.microsoft.com,200,1150.69,UP,2026-12-10 20:47:34.883387
+https://www.github.com,200,1832.15,UP,2026-12-10 20:47:36.734160
+https://www.youtube.com,200,1042.36,UP,2026-12-10 20:47:37.777783
+https://www.apple.com,200,1104.56,UP,2026-12-10 20:47:38.883521
+https://www.python.org,200,878.26,UP,2026-12-10 20:47:39.763024
+https://www.reddit.com,200,931.94,UP,2026-12-10 20:47:40.696460
+https://www.linkedin.com,200,1340.43,UP,2026-12-10 20:47:42.040162
+https://www.google.com,200,1733.74,UP,2026-12-10 20:52:45.517792
+https://www.amazon.com,503,1750.92,HTTP ERROR,2026-12-10 20:52:47.278482
+https://www.wikipedia.org,403,799.91,HTTP ERROR,2026-12-10 20:52:48.080369
+https://www.microsoft.com,200,847.52,UP,2026-12-10 20:52:48.929440
+https://www.github.com,200,1646.73,UP,2026-12-10 20:52:50.586039
+https://www.youtube.com,200,885.41,UP,2026-12-10 20:52:51.472753
+https://www.apple.com,200,923.79,UP,2026-12-10 20:52:52.398215
+https://www.python.org,200,725.3,UP,2026-12-10 20:52:53.124644
+https://www.reddit.com,200,715.31,UP,2026-12-10 20:52:53.841367
+https://www.linkedin.com,200,1099.57,UP,2026-12-10 20:52:54.942305
+https://www.google.com,200,888.54,UP,2026-12-10 20:58:01.613377
+https://www.amazon.com,503,998.44,HTTP ERROR,2026-12-10 20:58:02.621100
+https://www.wikipedia.org,403,848.23,HTTP ERROR,2026-12-10 20:58:03.502548
+https://www.microsoft.com,200,889.78,UP,2026-12-10 20:58:04.393526
+https://www.github.com,200,1650.31,UP,2026-12-10 20:58:06.047084
+https://www.youtube.com,200,996.01,UP,2026-12-10 20:58:07.147100
+https://www.apple.com,200,912.81,UP,2026-12-10 20:58:08.061246
+https://www.python.org,200,821.69,UP,2026-12-10 20:58:08.884120
+https://www.reddit.com,200,876.09,UP,2026-12-10 20:58:09.761382
+https://www.linkedin.com,200,1615.99,UP,2026-12-10 20:58:11.380217
+https://www.google.com,200,1154.4,UP,2026-12-10 21:03:14.198317
+https://www.amazon.com,503,1104.48,HTTP ERROR,2026-12-10 21:03:15.310511
+https://www.wikipedia.org,403,1186.79,HTTP ERROR,2026-12-10 21:03:16.499146
+https://www.microsoft.com,200,963.06,UP,2026-12-10 21:03:17.466757
+https://www.github.com,200,1823.71,UP,2026-12-10 21:03:19.293183
+https://www.youtube.com,200,1027.41,UP,2026-12-10 21:03:20.330882
+https://www.apple.com,200,907.53,UP,2026-12-10 21:03:21.239658
+https://www.python.org,200,887.12,UP,2026-12-10 21:03:22.141307
+https://www.reddit.com,200,902.35,UP,2026-12-10 21:03:23.045064
+https://www.linkedin.com,200,1148.36,UP,2026-12-10 21:03:24.194962
+https://www.google.com,200,1165.97,UP,2026-12-10 21:08:27.897967
+https://www.amazon.com,503,1633.65,HTTP ERROR,2026-12-10 21:08:29.542267
+https://www.wikipedia.org,403,884.69,HTTP ERROR,2026-12-10 21:08:30.428539
+https://www.microsoft.com,200,1140.5,UP,2026-12-10 21:08:31.570369
+https://www.github.com,200,2303.48,UP,2026-12-10 21:08:33.879956
+https://www.youtube.com,200,1336.01,UP,2026-12-10 21:08:35.217459
+https://www.apple.com,200,1290.65,UP,2026-12-10 21:08:36.509777
+https://www.python.org,200,1186.13,UP,2026-12-10 21:08:37.697516
+https://www.reddit.com,200,1327.34,UP,2026-12-10 21:08:39.030999
+https://www.linkedin.com,200,2127.21,UP,2026-12-10 21:08:41.161072
+https://www.google.com,200,1349.76,UP,2026-12-11 09:35:39.884508
+https://www.amazon.com,503,1878.96,HTTP ERROR,2026-12-11 09:35:41.921087
+https://www.wikipedia.org,403,1154.42,HTTP ERROR,2026-12-11 09:35:43.092002
+https://www.microsoft.com,200,1378.72,UP,2026-12-11 09:35:44.472609
+https://www.github.com,200,2922.55,UP,2026-12-11 09:35:47.400951
+https://www.youtube.com,200,1508.55,UP,2026-12-11 09:35:48.931220
+https://www.apple.com,200,1205.47,UP,2026-12-11 09:35:50.150742
+https://www.python.org,200,1224.26,UP,2026-12-11 09:35:51.390583
+https://www.reddit.com,200,2149.02,UP,2026-12-11 09:35:53.707130
+https://www.linkedin.com,200,1527.01,UP,2026-12-11 09:35:55.241789
+https://www.google.com,200,1188.83,UP,2026-12-11 09:40:57.956780
+https://www.amazon.com,503,1140.39,HTTP ERROR,2026-12-11 09:40:59.103545
+https://www.wikipedia.org,403,1332.01,HTTP ERROR,2026-12-11 09:41:00.440335
+https://www.microsoft.com,200,780.28,UP,2026-12-11 09:41:01.222224
+https://www.github.com,200,1860.71,UP,2026-12-11 09:41:03.084014
+https://www.youtube.com,200,1588.52,UP,2026-12-11 09:41:04.871366
+https://www.apple.com,200,1147.58,UP,2026-12-11 09:41:06.021117
+https://www.python.org,200,870.3,UP,2026-12-11 09:41:06.893005
+https://www.reddit.com,200,660.41,UP,2026-12-11 09:41:07.554616
+https://www.linkedin.com,200,1052.76,UP,2026-12-11 09:41:08.608876
+https://www.google.com,200,1302.86,UP,2026-12-11 09:46:10.855202
+https://www.amazon.com,503,861.84,HTTP ERROR,2026-12-11 09:46:11.720201
+https://www.wikipedia.org,403,715.44,HTTP ERROR,2026-12-11 09:46:12.437029
+https://www.microsoft.com,200,1291.17,UP,2026-12-11 09:46:13.729638
+https://www.github.com,200,1466.9,UP,2026-12-11 09:46:15.197629
+https://www.youtube.com,200,779.0,UP,2026-12-11 09:46:15.977785
+https://www.apple.com,200,956.35,UP,2026-12-11 09:46:16.935596
+https://www.python.org,200,639.53,UP,2026-12-11 09:46:17.576225
+https://www.reddit.com,200,612.14,UP,2026-12-11 09:46:18.190264
+https://www.linkedin.com,200,1518.09,UP,2026-12-11 09:46:19.713724
+https://www.google.com,200,2168.43,UP,2026-12-11 09:51:23.950269
+https://www.amazon.com,503,1069.9,HTTP ERROR,2026-12-11 09:51:25.023992
+https://www.wikipedia.org,403,752.95,HTTP ERROR,2026-12-11 09:51:25.778693
+https://www.microsoft.com,200,2049.8,UP,2026-12-11 09:51:27.829651
+https://www.github.com,200,1706.49,UP,2026-12-11 09:51:29.537573
+https://www.youtube.com,200,790.82,UP,2026-12-11 09:51:30.329457
+https://www.apple.com,200,1021.5,UP,2026-12-11 09:51:31.361128
+https://www.python.org,200,644.03,UP,2026-12-11 09:51:32.006317
+https://www.reddit.com,200,629.15,UP,2026-12-11 09:51:32.636466
+https://www.linkedin.com,200,1281.83,UP,2026-12-11 09:51:33.919488
+https://www.google.com,200,1329.93,UP,2026-12-11 09:56:36.185600
+https://www.amazon.com,503,1373.52,HTTP ERROR,2026-12-11 09:56:37.562206
+https://www.wikipedia.org,403,946.77,HTTP ERROR,2026-12-11 09:56:38.510340
+https://www.microsoft.com,200,930.76,UP,2026-12-11 09:56:39.442368
+https://www.github.com,200,1371.36,UP,2026-12-11 09:56:40.815560
+https://www.youtube.com,200,791.33,UP,2026-12-11 09:56:41.607973
+https://www.apple.com,200,704.21,UP,2026-12-11 09:56:42.313872
+https://www.python.org,200,697.89,UP,2026-12-11 09:56:43.012713
+https://www.reddit.com,200,570.0,UP,2026-12-11 09:56:43.583892
+https://www.linkedin.com,200,919.6,UP,2026-12-11 09:56:44.505235
+https://www.google.com,200,1481.77,UP,2026-12-11 10:01:47.107616
+https://www.amazon.com,503,984.07,HTTP ERROR,2026-12-11 10:01:48.098770
+https://www.wikipedia.org,403,1170.24,HTTP ERROR,2026-12-11 10:01:49.270534
+https://www.microsoft.com,200,1191.99,UP,2026-12-11 10:01:50.465138
+https://www.github.com,200,2727.7,UP,2026-12-11 10:01:53.197197
+https://www.youtube.com,200,1309.74,UP,2026-12-11 10:01:54.508642
+https://www.apple.com,200,1872.93,UP,2026-12-11 10:01:56.382556
+https://www.python.org,200,1814.8,UP,2026-12-11 10:01:58.208153
+https://www.reddit.com,200,1112.94,UP,2026-12-11 10:01:59.331154
+https://www.linkedin.com,200,1497.43,UP,2026-12-11 10:02:00.830011
+https://www.google.com,200,1089.23,UP,2026-12-11 10:07:02.956263
+https://www.amazon.com,503,1493.85,HTTP ERROR,2026-12-11 10:07:04.454655
+https://www.wikipedia.org,403,858.59,HTTP ERROR,2026-12-11 10:07:05.321845
+https://www.microsoft.com,200,758.45,UP,2026-12-11 10:07:06.081309
+https://www.github.com,200,1732.91,UP,2026-12-11 10:07:07.815419
+https://www.youtube.com,200,1160.43,UP,2026-12-11 10:07:08.977219
+https://www.apple.com,200,1085.41,UP,2026-12-11 10:07:10.063614
+https://www.python.org,200,916.03,UP,2026-12-11 10:07:10.980939
+https://www.reddit.com,200,659.84,UP,2026-12-11 10:07:11.641790
+https://www.linkedin.com,200,1387.35,UP,2026-12-11 10:07:13.030451
+https://www.google.com,200,1196.51,UP,2026-12-11 10:12:15.997436
+https://www.amazon.com,503,958.6,HTTP ERROR,2026-12-11 10:12:16.962138
+https://www.wikipedia.org,403,971.26,HTTP ERROR,2026-12-11 10:12:17.934730
+https://www.microsoft.com,200,906.74,UP,2026-12-11 10:12:18.842698
+https://www.github.com,200,1901.5,UP,2026-12-11 10:12:20.745630
+https://www.youtube.com,200,1197.15,UP,2026-12-11 10:12:21.943900
+https://www.apple.com,200,1290.14,UP,2026-12-11 10:12:23.235103
+https://www.python.org,200,1158.33,UP,2026-12-11 10:12:24.394674
+https://www.reddit.com,200,1006.88,UP,2026-12-11 10:12:25.402891
+https://www.linkedin.com,200,943.6,UP,2026-12-11 10:12:26.506735
+https://www.google.com,200,1759.92,UP,2026-12-11 10:17:30.935477
+https://www.amazon.com,503,2067.46,HTTP ERROR,2026-12-11 10:17:33.011867
+https://www.wikipedia.org,403,1358.47,HTTP ERROR,2026-12-11 10:17:34.375348
+https://www.microsoft.com,200,1709.31,UP,2026-12-11 10:17:36.087748
+https://www.github.com,200,3777.85,UP,2026-12-11 10:17:39.872370
+https://www.youtube.com,200,1237.64,UP,2026-12-11 10:17:41.111403
+https://www.apple.com,200,1478.68,UP,2026-12-11 10:17:42.594107
+https://www.python.org,200,1209.48,UP,2026-12-11 10:17:43.805929
+https://www.reddit.com,200,1252.84,UP,2026-12-11 10:17:45.060603
+https://www.linkedin.com,200,1615.97,UP,2026-12-11 10:17:46.686735
+https://www.google.com,200,1390.79,UP,2026-12-11 10:22:49.509460
+https://www.amazon.com,503,1359.97,HTTP ERROR,2026-12-11 10:22:50.875345
+https://www.wikipedia.org,403,1164.36,HTTP ERROR,2026-12-11 10:22:52.042128
+https://www.microsoft.com,200,1475.45,UP,2026-12-11 10:22:53.519095
+https://www.github.com,200,2427.68,UP,2026-12-11 10:22:55.949004
+https://www.youtube.com,200,1229.79,UP,2026-12-11 10:22:57.180459
+https://www.apple.com,200,1333.64,UP,2026-12-11 10:22:58.515383
+https://www.python.org,200,1092.82,UP,2026-12-11 10:22:59.612614
+https://www.reddit.com,200,3262.25,UP,2026-12-11 10:23:02.876570
+https://www.linkedin.com,200,1415.38,UP,2026-12-11 10:23:04.294637
+https://www.google.com,200,1622.74,UP,2026-12-11 10:28:07.680582
+https://www.amazon.com,503,1179.96,HTTP ERROR,2026-12-11 10:28:08.865338
+https://www.wikipedia.org,403,1102.82,HTTP ERROR,2026-12-11 10:28:09.974187
+https://www.microsoft.com,200,914.46,UP,2026-12-11 10:28:10.890247
+https://www.github.com,200,2093.42,UP,2026-12-11 10:28:12.985636
+https://www.youtube.com,200,1389.17,UP,2026-12-11 10:28:14.377106
+https://www.apple.com,200,1841.12,UP,2026-12-11 10:28:16.226449
+https://www.python.org,200,1289.23,UP,2026-12-11 10:28:17.532696
+https://www.reddit.com,200,3438.96,UP,2026-12-11 10:28:20.973110
+https://www.linkedin.com,200,1774.45,UP,2026-12-11 10:28:22.753743
+https://www.google.com,200,1857.72,UP,2026-12-11 10:33:26.048614
+https://www.amazon.com,503,2260.58,HTTP ERROR,2026-12-11 10:33:28.316094
+https://www.wikipedia.org,403,1196.8,HTTP ERROR,2026-12-11 10:33:29.514660
+https://www.microsoft.com,200,1485.22,UP,2026-12-11 10:33:31.001301
+https://www.github.com,200,4709.61,UP,2026-12-11 10:33:35.712813
+https://www.youtube.com,200,1700.19,UP,2026-12-11 10:33:37.421856
+https://www.apple.com,200,1059.84,UP,2026-12-11 10:33:38.483227
+https://www.python.org,200,1097.15,UP,2026-12-11 10:33:39.582072
+https://www.reddit.com,200,952.27,UP,2026-12-11 10:33:40.537707
+https://www.linkedin.com,200,1302.74,UP,2026-12-11 10:33:41.841671
+https://www.google.com,200,1622.6,UP,2026-12-11 10:38:44.815426
+https://www.amazon.com,503,1377.11,HTTP ERROR,2026-12-11 10:38:46.199378
+https://www.wikipedia.org,403,1415.67,HTTP ERROR,2026-12-11 10:38:47.616625
+https://www.microsoft.com,200,4153.83,UP,2026-12-11 10:38:51.771738
+https://www.github.com,200,2097.52,UP,2026-12-11 10:38:53.876434
+https://www.youtube.com,200,1932.77,UP,2026-12-11 10:38:55.811229
+https://www.apple.com,200,1926.23,UP,2026-12-11 10:38:57.738955
+https://www.python.org,200,1012.49,UP,2026-12-11 10:38:58.752785
+https://www.reddit.com,200,903.18,UP,2026-12-11 10:38:59.657369
+https://www.linkedin.com,200,1657.22,UP,2026-12-11 10:39:01.321973
+https://www.google.com,200,1313.72,UP,2026-12-11 10:44:05.463436
+https://www.amazon.com,503,1581.36,HTTP ERROR,2026-12-11 10:44:07.049499
+https://www.wikipedia.org,403,1275.78,HTTP ERROR,2026-12-11 10:44:08.327326
+https://www.microsoft.com,200,1208.07,UP,2026-12-11 10:44:09.536802
+https://www.github.com,200,2173.99,UP,2026-12-11 10:44:11.712523
+https://www.youtube.com,200,1151.44,UP,2026-12-11 10:44:12.865108
+https://www.apple.com,200,2278.75,UP,2026-12-11 10:44:15.145126
+https://www.python.org,200,1257.02,UP,2026-12-11 10:44:16.403731
+https://www.reddit.com,200,1943.69,UP,2026-12-11 10:44:18.348601
+https://www.linkedin.com,200,1721.13,UP,2026-12-11 10:44:20.070990
+https://www.google.com,200,1772.59,UP,2026-12-11 11:08:50.699774
+https://www.amazon.com,503,1371.85,HTTP ERROR,2026-12-11 11:08:52.088280
+https://www.wikipedia.org,403,1350.54,HTTP ERROR,2026-12-11 11:08:53.449919
+https://www.microsoft.com,200,1393.05,UP,2026-12-11 11:08:54.844249
+https://www.github.com,200,2867.49,UP,2026-12-11 11:08:57.732222
+https://www.youtube.com,200,2199.23,UP,2026-12-11 11:08:59.933701
+https://www.apple.com,200,1541.62,UP,2026-12-11 11:09:01.527480
+https://www.python.org,200,1297.47,UP,2026-12-11 11:09:03.058610
+https://www.reddit.com,200,1245.16,UP,2026-12-11 11:09:04.841024
+https://www.linkedin.com,200,1781.07,UP,2026-12-11 11:09:06.624354
+https://www.google.com,200,1477.02,UP,2026-12-11 11:14:12.303390
+https://www.amazon.com,503,2032.42,HTTP ERROR,2026-12-11 11:14:14.417782
+https://www.wikipedia.org,403,1436.67,HTTP ERROR,2026-12-11 11:14:15.855951
+https://www.microsoft.com,200,2614.07,UP,2026-12-11 11:14:18.482014
+https://www.github.com,200,5921.88,UP,2026-12-11 11:14:24.428946
+https://www.youtube.com,200,1538.59,UP,2026-12-11 11:14:25.969099
+https://www.apple.com,200,2830.36,UP,2026-12-11 11:14:28.801014
+https://www.python.org,200,3619.64,UP,2026-12-11 11:14:32.467805
+https://www.reddit.com,200,2376.8,UP,2026-12-11 11:14:34.858490
+https://www.linkedin.com,200,2060.91,UP,2026-12-11 11:14:36.928020
+https://www.google.com,200,1441.77,UP,2026-12-11 11:19:40.318399
+https://www.amazon.com,503,1536.52,HTTP ERROR,2026-12-11 11:19:41.863186
+https://www.wikipedia.org,403,1580.8,HTTP ERROR,2026-12-11 11:19:43.447045
+https://www.microsoft.com,200,1525.73,UP,2026-12-11 11:19:44.974652
+https://www.github.com,200,2957.93,UP,2026-12-11 11:19:47.934032
+https://www.youtube.com,200,1222.23,UP,2026-12-11 11:19:49.157848
+https://www.apple.com,200,1095.97,UP,2026-12-11 11:19:50.255081
+https://www.python.org,200,2059.25,UP,2026-12-11 11:19:52.315604
+https://www.reddit.com,200,1267.78,UP,2026-12-11 11:19:53.586568
+https://www.linkedin.com,200,2746.66,UP,2026-12-11 11:19:56.335148
+https://www.google.com,200,1252.46,UP,2026-12-11 11:24:59.018550
+https://www.amazon.com,503,1197.55,HTTP ERROR,2026-12-11 11:25:00.221453
+https://www.wikipedia.org,403,1135.78,HTTP ERROR,2026-12-11 11:25:01.359059
+https://www.microsoft.com,200,985.44,UP,2026-12-11 11:25:02.345680
+https://www.github.com,200,2750.08,UP,2026-12-11 11:25:05.097238
+https://www.youtube.com,200,1312.34,UP,2026-12-11 11:25:06.410713
+https://www.apple.com,200,1670.74,UP,2026-12-11 11:25:08.082865
+https://www.python.org,200,2216.61,UP,2026-12-11 11:25:10.313841
+https://www.reddit.com,200,6017.79,UP,2026-12-11 11:25:16.342247
+https://www.linkedin.com,200,1396.31,UP,2026-12-11 11:25:17.745602
+https://www.google.com,200,1306.22,UP,2026-12-11 11:30:20.481434
+https://www.amazon.com,503,1440.07,HTTP ERROR,2026-12-11 11:30:21.925700
+https://www.wikipedia.org,403,1088.17,HTTP ERROR,2026-12-11 11:30:23.018591
+https://www.microsoft.com,200,1082.07,UP,2026-12-11 11:30:24.102054
+https://www.github.com,200,2068.21,UP,2026-12-11 11:30:26.171498
+https://www.youtube.com,200,1601.86,UP,2026-12-11 11:30:27.775373
+https://www.apple.com,200,2020.53,UP,2026-12-11 11:30:29.801487
+https://www.python.org,200,1060.35,UP,2026-12-11 11:30:30.863189
+https://www.reddit.com,200,1144.29,UP,2026-12-11 11:30:32.008681
+https://www.linkedin.com,200,1400.55,UP,2026-12-11 11:30:33.410546
+https://www.google.com,200,1167.08,UP,2026-12-11 11:35:36.210174
+https://www.amazon.com,503,1549.2,HTTP ERROR,2026-12-11 11:35:37.763085
+https://www.wikipedia.org,403,794.07,HTTP ERROR,2026-12-11 11:35:38.558458
+https://www.microsoft.com,200,821.06,UP,2026-12-11 11:35:39.380701
+https://www.github.com,200,1674.28,UP,2026-12-11 11:35:41.056387
+https://www.youtube.com,200,1417.78,UP,2026-12-11 11:35:42.475686
+https://www.apple.com,200,1247.26,UP,2026-12-11 11:35:43.724535
+https://www.python.org,200,1032.29,UP,2026-12-11 11:35:44.758142
+https://www.reddit.com,200,847.26,UP,2026-12-11 11:35:45.606538
+https://www.linkedin.com,200,2037.46,UP,2026-12-11 11:35:47.646146
+https://www.google.com,200,1729.29,UP,2026-12-11 11:40:51.691281
+https://www.amazon.com,503,1392.91,HTTP ERROR,2026-12-11 11:40:53.090978
+https://www.wikipedia.org,403,1269.45,HTTP ERROR,2026-12-11 11:40:54.365364
+https://www.microsoft.com,200,1356.39,UP,2026-12-11 11:40:55.723172
+https://www.github.com,200,2077.14,UP,2026-12-11 11:40:57.802944
+https://www.youtube.com,200,1257.75,UP,2026-12-11 11:40:59.065283
+https://www.apple.com,200,878.55,UP,2026-12-11 11:40:59.945855
+https://www.python.org,200,857.11,UP,2026-12-11 11:41:00.804141
+https://www.reddit.com,200,802.6,UP,2026-12-11 11:41:01.608384
+https://www.linkedin.com,200,1283.12,UP,2026-12-11 11:41:02.892685
+https://www.google.com,200,948.2,UP,2026-12-11 11:46:04.974719
+https://www.amazon.com,503,1049.4,HTTP ERROR,2026-12-11 11:46:06.027714
+https://www.wikipedia.org,403,662.76,HTTP ERROR,2026-12-11 11:46:06.692523
+https://www.microsoft.com,200,804.6,UP,2026-12-11 11:46:07.498919
+https://www.github.com,200,2051.34,UP,2026-12-11 11:46:09.552078
+https://www.youtube.com,200,871.63,UP,2026-12-11 11:46:10.424763
+https://www.apple.com,200,1095.48,UP,2026-12-11 11:46:11.521331
+https://www.python.org,200,739.73,UP,2026-12-11 11:46:12.262460
+https://www.reddit.com,200,799.22,UP,2026-12-11 11:46:13.062671
+https://www.linkedin.com,200,1028.19,UP,2026-12-11 11:46:14.092307
+https://www.google.com,200,917.54,UP,2026-12-11 11:51:15.955928
+https://www.amazon.com,200,1157.88,UP,2026-12-11 11:51:17.119901
+https://www.wikipedia.org,403,1161.06,HTTP ERROR,2026-12-11 11:51:18.282652
+https://www.microsoft.com,200,673.92,UP,2026-12-11 11:51:18.957680
+https://www.github.com,200,1381.25,UP,2026-12-11 11:51:20.340148
+https://www.youtube.com,200,1376.56,UP,2026-12-11 11:51:21.717904
+https://www.apple.com,200,611.21,UP,2026-12-11 11:51:22.330307
+https://www.python.org,200,747.44,UP,2026-12-11 11:51:23.079601
+https://www.reddit.com,200,1615.56,UP,2026-12-11 11:51:24.696230
+https://www.linkedin.com,200,886.72,UP,2026-12-11 11:51:25.585174
+https://www.google.com,200,993.23,UP,2026-12-11 11:56:27.545633
+https://www.amazon.com,503,1360.73,HTTP ERROR,2026-12-11 11:56:28.910017
+https://www.wikipedia.org,403,726.75,HTTP ERROR,2026-12-11 11:56:29.638177
+https://www.microsoft.com,200,713.85,UP,2026-12-11 11:56:30.353796
+https://www.github.com,200,1282.32,UP,2026-12-11 11:56:31.637290
+https://www.youtube.com,200,783.86,UP,2026-12-11 11:56:32.422255
+https://www.apple.com,200,959.84,UP,2026-12-11 11:56:33.383273
+https://www.python.org,200,737.05,UP,2026-12-11 11:56:34.121472
+https://www.reddit.com,200,1869.22,UP,2026-12-11 11:56:35.991768
+https://www.linkedin.com,200,935.74,UP,2026-12-11 11:56:36.929142
+https://www.google.com,200,1084.39,UP,2026-12-11 12:01:38.946087
+https://www.amazon.com,200,2056.82,UP,2026-12-11 12:01:41.104212
+https://www.wikipedia.org,403,644.0,HTTP ERROR,2026-12-11 12:01:41.749422
+https://www.microsoft.com,200,646.67,UP,2026-12-11 12:01:42.397200
+https://www.github.com,200,1425.62,UP,2026-12-11 12:01:43.824069
+https://www.youtube.com,200,959.1,UP,2026-12-11 12:01:44.784533
+https://www.apple.com,200,690.3,UP,2026-12-11 12:01:45.476010
+https://www.python.org,200,750.66,UP,2026-12-11 12:01:46.227680
+https://www.reddit.com,200,589.57,UP,2026-12-11 12:01:46.818338
+https://www.linkedin.com,200,1243.11,UP,2026-12-11 12:01:48.062589
+https://www.google.com,200,954.22,UP,2026-12-11 12:06:49.884866
+https://www.amazon.com,503,1270.7,HTTP ERROR,2026-12-11 12:06:51.159183
+https://www.wikipedia.org,403,631.23,HTTP ERROR,2026-12-11 12:06:51.792284
+https://www.microsoft.com,200,778.25,UP,2026-12-11 12:06:52.571985
+https://www.github.com,200,1397.6,UP,2026-12-11 12:06:53.970686
+https://www.youtube.com,200,1213.34,UP,2026-12-11 12:06:55.185348
+https://www.apple.com,200,1442.9,UP,2026-12-11 12:06:56.629786
+https://www.python.org,200,696.91,UP,2026-12-11 12:06:57.327763
+https://www.reddit.com,200,1904.13,UP,2026-12-11 12:06:59.232999
+https://www.linkedin.com,200,1142.85,UP,2026-12-11 12:07:00.377646
+https://www.google.com,200,1017.1,UP,2026-12-11 12:12:02.449148
+https://www.amazon.com,503,900.74,HTTP ERROR,2026-12-11 12:12:03.353699
+https://www.wikipedia.org,403,684.3,HTTP ERROR,2026-12-11 12:12:04.040506
+https://www.microsoft.com,200,1727.07,UP,2026-12-11 12:12:05.769082
+https://www.github.com,200,1775.65,UP,2026-12-11 12:12:07.546047
+https://www.youtube.com,200,795.42,UP,2026-12-11 12:12:08.342499
+https://www.apple.com,200,569.33,UP,2026-12-11 12:12:08.912937
+https://www.python.org,200,702.84,UP,2026-12-11 12:12:09.616888
+https://www.reddit.com,200,1916.55,UP,2026-12-11 12:12:11.534340
+https://www.linkedin.com,200,982.83,UP,2026-12-11 12:12:12.518417
+https://www.google.com,200,884.73,UP,2026-12-11 12:17:14.332711
+https://www.amazon.com,503,1291.1,HTTP ERROR,2026-12-11 12:17:15.627273
+https://www.wikipedia.org,403,956.52,HTTP ERROR,2026-12-11 12:17:16.585270
+https://www.microsoft.com,200,956.16,UP,2026-12-11 12:17:17.542504
+https://www.github.com,200,1815.57,UP,2026-12-11 12:17:19.359757
+https://www.youtube.com,200,3186.99,UP,2026-12-11 12:17:22.549899
+https://www.apple.com,200,1516.05,UP,2026-12-11 12:17:24.068564
+https://www.python.org,200,1332.02,UP,2026-12-11 12:17:25.409998
+https://www.reddit.com,200,2149.72,UP,2026-12-11 12:17:27.561562
+https://www.linkedin.com,200,1512.64,UP,2026-12-11 12:17:29.076084
+https://www.google.com,200,1525.6,UP,2026-12-11 12:22:33.094676
+https://www.amazon.com,503,1695.29,HTTP ERROR,2026-12-11 12:22:34.801991
+https://www.wikipedia.org,403,969.26,HTTP ERROR,2026-12-11 12:22:35.784005
+https://www.microsoft.com,200,1415.65,UP,2026-12-11 12:22:37.203043
+https://www.github.com,200,4178.53,UP,2026-12-11 12:22:41.397856
+https://www.youtube.com,200,2086.56,UP,2026-12-11 12:22:43.513158
+https://www.apple.com,200,2266.26,UP,2026-12-11 12:22:45.782765
+https://www.python.org,200,3563.13,UP,2026-12-11 12:22:49.370485
+https://www.reddit.com,200,3655.01,UP,2026-12-11 12:22:53.031812
+https://www.linkedin.com,200,2253.67,UP,2026-12-11 12:22:55.295987
+https://www.google.com,200,1723.65,UP,2026-12-11 12:27:58.490756
+https://www.amazon.com,503,1264.2,HTTP ERROR,2026-12-11 12:27:59.761323
+https://www.wikipedia.org,403,1540.63,HTTP ERROR,2026-12-11 12:28:01.303945
+https://www.microsoft.com,200,1910.87,UP,2026-12-11 12:28:03.220541
+https://www.github.com,200,5065.29,UP,2026-12-11 12:28:08.287350
+https://www.youtube.com,200,2227.91,UP,2026-12-11 12:28:10.516996
+https://www.apple.com,200,1076.7,UP,2026-12-11 12:28:11.594964
+https://www.python.org,200,938.03,UP,2026-12-11 12:28:12.535332
+https://www.reddit.com,200,3586.85,UP,2026-12-11 12:28:16.123590
+https://www.linkedin.com,200,2365.26,UP,2026-12-11 12:28:18.493919
+https://www.google.com,200,2845.15,UP,2026-12-11 12:33:25.920452
+https://www.amazon.com,503,3721.36,HTTP ERROR,2026-12-11 12:33:29.662497
+https://www.wikipedia.org,403,2500.4,HTTP ERROR,2026-12-11 12:33:32.165134
+https://www.microsoft.com,200,3422.15,UP,2026-12-11 12:33:35.588587
+https://www.github.com,200,4925.48,UP,2026-12-11 12:33:40.515574
+https://www.youtube.com,200,3702.18,UP,2026-12-11 12:33:44.228313
+https://www.apple.com,200,2436.47,UP,2026-12-11 12:33:46.667917
+https://www.python.org,200,2124.4,UP,2026-12-11 12:33:48.796984
+https://www.reddit.com,200,1982.51,UP,2026-12-11 12:33:50.781145
+https://www.linkedin.com,200,3240.81,UP,2026-12-11 12:33:54.056282
+https://www.google.com,200,3004.33,UP,2026-12-11 12:38:59.363405
+https://www.amazon.com,503,2567.92,HTTP ERROR,2026-12-11 12:39:01.943466
+https://www.wikipedia.org,403,2358.66,HTTP ERROR,2026-12-11 12:39:04.304918
+https://www.microsoft.com,200,3020.75,UP,2026-12-11 12:39:07.327510
+https://www.github.com,200,8394.41,UP,2026-12-11 12:39:15.727901
+https://www.youtube.com,200,3911.83,UP,2026-12-11 12:39:19.642245
+https://www.apple.com,200,3874.6,UP,2026-12-11 12:39:23.520702
+https://www.python.org,200,2405.26,UP,2026-12-11 12:39:25.931263
+https://www.reddit.com,200,2984.83,UP,2026-12-11 12:39:28.917539
+https://www.linkedin.com,200,2549.92,UP,2026-12-11 12:39:31.483206
+https://www.google.com,200,2682.79,UP,2026-12-11 12:44:37.046984
+https://www.amazon.com,503,2366.36,HTTP ERROR,2026-12-11 12:44:39.420886
+https://www.wikipedia.org,403,2279.52,HTTP ERROR,2026-12-11 12:44:41.707360
+https://www.microsoft.com,200,2540.94,UP,2026-12-11 12:44:44.249783
+https://www.github.com,200,4862.16,UP,2026-12-11 12:44:49.115721
+https://www.youtube.com,200,5507.15,UP,2026-12-11 12:44:54.626386
+https://www.apple.com,200,4523.77,UP,2026-12-11 12:44:59.175901
+https://www.python.org,200,2907.46,UP,2026-12-11 12:45:02.084928
+https://www.reddit.com,200,1959.43,UP,2026-12-11 12:45:04.045701
+https://www.linkedin.com,200,2213.27,UP,2026-12-11 12:45:06.263994
+https://www.google.com,200,1804.31,UP,2026-12-11 12:50:10.288404
+https://www.amazon.com,503,1772.32,HTTP ERROR,2026-12-11 12:50:12.066006
+https://www.wikipedia.org,403,1771.84,HTTP ERROR,2026-12-11 12:50:13.841669
+https://www.microsoft.com,200,1608.63,UP,2026-12-11 12:50:15.452212
+https://www.github.com,200,3286.19,UP,2026-12-11 12:50:18.739589
+https://www.youtube.com,200,1522.69,UP,2026-12-11 12:50:20.266625
+https://www.apple.com,200,2847.56,UP,2026-12-11 12:50:23.119745
+https://www.python.org,200,1729.79,UP,2026-12-11 12:50:24.861074
+https://www.reddit.com,200,1923.13,UP,2026-12-11 12:50:26.785429
+https://www.linkedin.com,200,3331.81,UP,2026-12-11 12:50:30.119021
+https://www.google.com,200,2109.66,UP,2026-12-11 12:55:34.986936
+https://www.amazon.com,503,3025.18,HTTP ERROR,2026-12-11 12:55:38.024548
+https://www.wikipedia.org,403,1567.97,HTTP ERROR,2026-12-11 12:55:39.627025
+https://www.microsoft.com,200,3552.87,UP,2026-12-11 12:55:43.187782
+https://www.github.com,200,3996.93,UP,2026-12-11 12:55:47.185832
+https://www.youtube.com,200,4973.06,UP,2026-12-11 12:55:52.164260
+https://www.apple.com,200,5180.59,UP,2026-12-11 12:55:57.369466
+https://www.python.org,200,1503.58,UP,2026-12-11 12:55:58.877715
+https://www.reddit.com,200,1448.3,UP,2026-12-11 12:56:00.330472
+https://www.linkedin.com,200,4070.9,UP,2026-12-11 12:56:04.403504
+https://www.google.com,200,3356.51,UP,2026-12-14 10:03:26.627918
+https://www.amazon.com,503,3152.19,HTTP ERROR,2026-12-14 10:03:30.001884
+https://www.wikipedia.org,403,1953.35,HTTP ERROR,2026-12-14 10:03:31.965323
+https://www.microsoft.com,200,2163.18,UP,2026-12-14 10:03:34.151178
+https://www.github.com,200,3485.17,UP,2026-12-14 10:03:37.649559
+https://www.youtube.com,200,2936.27,UP,2026-12-14 10:03:40.601250
+https://www.apple.com,200,2172.4,UP,2026-12-14 10:03:42.777469
+https://www.python.org,200,5482.51,UP,2026-12-14 10:03:48.296826
+https://www.reddit.com,200,3118.2,UP,2026-12-14 10:03:51.492724
+https://www.linkedin.com,200,2685.13,UP,2026-12-14 10:03:54.198490
+https://www.google.com,200,3836.03,UP,2026-12-14 10:09:01.965314
+https://www.amazon.com,503,5356.25,HTTP ERROR,2026-12-14 10:09:07.389747
+https://www.wikipedia.org,403,2746.61,HTTP ERROR,2026-12-14 10:09:10.138521
+https://www.microsoft.com,200,2757.12,UP,2026-12-14 10:09:12.897657
+https://www.github.com,200,7751.57,UP,2026-12-14 10:09:20.652246
+https://www.youtube.com,200,2444.63,UP,2026-12-14 10:09:23.103456
+https://www.apple.com,200,4426.72,UP,2026-12-14 10:09:27.541524
+https://www.python.org,200,3297.19,UP,2026-12-14 10:09:30.840247
+https://www.reddit.com,200,1798.98,UP,2026-12-14 10:09:32.716686
+https://www.linkedin.com,200,2312.31,UP,2026-12-14 10:09:35.036001
+https://www.google.com,200,2892.04,UP,2026-12-14 10:14:42.886202
+https://www.amazon.com,503,4000.77,HTTP ERROR,2026-12-14 10:14:46.918569
+https://www.wikipedia.org,403,2737.83,HTTP ERROR,2026-12-14 10:14:49.668361
+https://www.microsoft.com,200,2805.98,UP,2026-12-14 10:14:52.493779
+https://www.github.com,200,6481.67,UP,2026-12-14 10:14:58.979313
+https://www.youtube.com,200,4675.74,UP,2026-12-14 10:15:03.675189
+https://www.apple.com,200,4125.86,UP,2026-12-14 10:15:07.809352
+https://www.python.org,200,2016.95,UP,2026-12-14 10:15:09.842791
+https://www.reddit.com,200,1979.38,UP,2026-12-14 10:15:11.854360
+https://www.linkedin.com,200,2460.83,UP,2026-12-14 10:15:14.340953
+https://www.google.com,200,3229.78,UP,2026-12-14 10:20:21.730031
+https://www.amazon.com,503,3371.46,HTTP ERROR,2026-12-14 10:20:25.130919
+https://www.wikipedia.org,403,3490.73,HTTP ERROR,2026-12-14 10:20:28.639686
+https://www.microsoft.com,200,2281.4,UP,2026-12-14 10:20:30.922841
+https://www.github.com,200,8234.98,UP,2026-12-14 10:20:39.174081
+https://www.youtube.com,200,6444.37,UP,2026-12-14 10:20:45.622012
+https://www.apple.com,200,7336.44,UP,2026-12-14 10:20:52.968989
+https://www.python.org,200,4212.8,UP,2026-12-14 10:20:57.297557
+https://www.reddit.com,200,2782.81,UP,2026-12-14 10:21:00.087407
+https://www.linkedin.com,200,2854.78,UP,2026-12-14 10:21:03.057611
+https://www.google.com,200,1844.24,UP,2026-12-14 10:26:09.158225
+https://www.amazon.com,503,1378.37,HTTP ERROR,2026-12-14 10:26:10.541827
+https://www.wikipedia.org,403,708.27,HTTP ERROR,2026-12-14 10:26:11.252113
+https://www.microsoft.com,200,744.63,UP,2026-12-14 10:26:11.997821
+https://www.github.com,200,1388.6,UP,2026-12-14 10:26:13.387618
+https://www.youtube.com,200,833.54,UP,2026-12-14 10:26:14.262222
+https://www.apple.com,200,899.76,UP,2026-12-14 10:26:15.163831
+https://www.python.org,200,684.76,UP,2026-12-14 10:26:15.849600
+https://www.reddit.com,200,2419.32,UP,2026-12-14 10:26:18.269867
+https://www.linkedin.com,200,1216.93,UP,2026-12-14 10:26:19.490259
+https://www.google.com,200,1501.49,UP,2026-12-14 10:31:22.769250
+https://www.amazon.com,503,1008.66,HTTP ERROR,2026-12-14 10:31:23.781799
+https://www.wikipedia.org,403,1053.66,HTTP ERROR,2026-12-14 10:31:24.840805
+https://www.microsoft.com,200,1406.17,UP,2026-12-14 10:31:26.250503
+https://www.github.com,200,1526.63,UP,2026-12-14 10:31:27.778427
+https://www.youtube.com,200,908.49,UP,2026-12-14 10:31:28.688552
+https://www.apple.com,200,1048.83,UP,2026-12-14 10:31:29.738976
+https://www.python.org,200,729.26,UP,2026-12-14 10:31:30.469248
+https://www.reddit.com,200,1260.87,UP,2026-12-14 10:31:31.731605
+https://www.linkedin.com,200,1338.47,UP,2026-12-14 10:31:33.079718
